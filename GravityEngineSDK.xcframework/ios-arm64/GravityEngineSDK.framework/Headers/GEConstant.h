@@ -220,3 +220,10 @@ typedef NS_ENUM(NSInteger, GEDeviceInfoType) {
     GEDeviceInfoType_SdkVersion,
     GEDeviceInfoType_SdkName,
 };
+
+
+typedef NS_ENUM(NSInteger, GECoarseValue) {
+    GECoarseValue_High,
+    GECoarseValue_Medium,
+    GECoarseValue_Low,
+};

@@ -652,6 +652,9 @@ typedef void (^CallbackWithError)(NSError * error);
 -(void)dryRunEventWithCallback:(NSString *)traceId otherParams:(NSDictionary*)otherParams callback:(id<GravityDryRunEventDelegate>)callback;
 
 -(void)getDeviceInfo:(GEDeviceInfoType)type callback:(void(^)(NSString * deviceInfo))completion;
+
++ (void)updatePostbackConversionValue:(NSInteger)fineValue coarseValue:(GECoarseValue)coarseValue lockWindow:(BOOL)lockWindow completionHandler:(nullable void (^)(NSError *__nullable error))completion;
+
 @end
 
 NS_ASSUME_NONNULL_END
